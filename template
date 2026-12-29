@@ -1,4 +1,4 @@
-c++
+```cpp
 //#define _GLIBCXX_DEBUG
 #include <bits/stdc++.h>
 using namespace std;
@@ -18,3 +18,4 @@ const ll INF = 1e18;
 int main(){
   
 }
+```
