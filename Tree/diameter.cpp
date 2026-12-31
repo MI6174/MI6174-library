@@ -29,7 +29,8 @@ vl dia(vl2 &Tree){
     }
   }
   ans.emplace_back(now);
-  rep(i,dist2[now]){
+  ll x = dist2[now];
+  rep(i,x){
     for(auto j : Tree[now]){
       if(dist2[j] == dist2[now] - 1){
         now = j;
