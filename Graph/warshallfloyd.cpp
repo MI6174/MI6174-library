@@ -5,7 +5,7 @@ vl2 warsh(vector<vector<pll>> &G){
     for(auto p : G[u]){
       ll v,c;
       tie(v,c) = p;
-      dist[u][v] = c;
+      chmin(dist[u][v],c);
     }
   }
   rep(k,G.size()){
