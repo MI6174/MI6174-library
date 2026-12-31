@@ -6,7 +6,7 @@ ll LIS(vl &P){
     R = lis.size() - 1;
     while(L != R){
       half = (L + R) / 2 + 1;
-      if(lis[half] <= i){
+      if(lis[half] < i){
         L = half;
       }
       else{
