@@ -11,7 +11,7 @@ struct trie{
         tree[now][S[i] - 'a'] = tree.size();
         tree.emplace_back(vl(26,-1));
       }
-      now = next;
+      now = tree[now][S[i] - 'a'];
     }
     return;
   }
