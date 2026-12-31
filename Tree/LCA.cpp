@@ -1,9 +1,8 @@
 vl2 anc;
 
 void LCA_mae(S_tree &s){
-  vl d,parent;
-  vl2 Depth,child;
-  S_tree{d,parent,Depth,child} = s;
+  vl d = s.d,parent = s.parent;
+  vl2 Depth = s.Depth,child = s.child;
   anc = vl2(d.size(),vl(20,-1));
   rep(i,d.size()){
     for(ll j : Depth[i]){
@@ -21,8 +20,7 @@ void LCA_mae(S_tree &s){
   return;
 }
 
-ll LCA(ll a,ll b,S_tree &s){
-  vl d = s.d;
+ll LCA(ll a,ll b,vl &d){
   if(d[a] > d[b]){
     swap(a,b);
   }
